@@ -17,7 +17,7 @@ A high-performance RC car built for racing competitions, featuring WiFi connecti
 ---
 
 ## 📚 Quick Links
-- [Setup Guide](Setup-Guide)  
+- [Setup Guide](🧰-Setup-Guide---Installation)
 - [Hardware Architecture](Hardware-Architecture)  
 - [Usage and Operation](Usage-and-Operation)  
 - [Security and Safety](Security-and-Safety)  
