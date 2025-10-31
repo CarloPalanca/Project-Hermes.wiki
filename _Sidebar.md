@@ -4,7 +4,7 @@
 
 ## 📘 Overview
 - [🏠 Home](Home)
-- [🧰 Setup Guide](🧰-Setup-Guide-Installation)
+- [🧰 Setup Guide](🧰-Setup-Guide---Installation)
 - [⚡ Hardware Architecture](Hardware-Architecture)
 - [🎮 Usage and Operation](Usage-and-Operation)
 
